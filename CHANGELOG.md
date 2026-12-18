@@ -1,5 +1,65 @@
 # Changelog
 
+## [v2.3.19](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.19)
+### 12/18/2026
+
+**Bugfix:**
+* With a cover page, the navbar shows at the top of the home page's content once the cover is scrolled past
+
+## [v2.3.18](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.18)
+### 12/18/2026
+
+**New:**
+* `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
+* A Modules page shows every module on a card, with its full title, a short description and its week
+
+**Improved:**
+* A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon
+* In a list of one card per row, a label such as Section 1 shows just below an icon title
+* Secondary and rounded buttons, the sticky Previous/Next bar on phones and the Edit this Page link now also work with the Docsify core theme
+
+## [v2.3.17](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.17)
+### 12/18/2026
+
+**Improved:**
+* A card's icon sits on its own line above the title, so a long title never wraps under it, and card titles wrap between words, not mid-word
+* Card icons are a little larger than the title, in the theme colour, and line up with its left edge; a title on two lines has tighter line spacing
+* A card's icon can go at the start of its title link, and a heading that is only a link no longer leaves an empty link for keyboard and screen reader users
+
+## [v2.3.16](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.16)
+### 12/17/2026
+
+**Improved:**
+* A card list has the same space below it as between its cards, giving a heading after it room
+
+## [v2.3.15](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.15)
+### 12/17/2026
+
+**New:**
+* Card titles can show in the heading colour, underlined only while the card is hovered or focused (`card-titles-plain`, added to a card list)
+
+**Improved:**
+* Every card that is a link shows a theme-coloured border while hovered or focused
+
+## [v2.3.14](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.14)
+### 12/16/2026
+
+**Improved:**
+* Banners grow with large text, such as the 36px of a presented page, so they no longer become a thin strip
+
+## [v2.3.13](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.13)
+### 12/14/2026
+
+**New:**
+* The Edit this Page link can go to the repository itself instead (`editThisPageLinkTo = 'repo'`), with a folder emoji – one link on every page to the course's files
+
+## [v2.3.12](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.12)
+### 12/12/2026
+
+**Improved:**
+* Embedly's script loads only on pages with a preview card (`embedly-card`), as in Docsify-This
+* Mermaid diagrams are on by default, as in Docsify-This – Mermaid still loads only on pages with a diagram
+
 ## [v2.3.11](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.11)
 ### 12/11/2026
 
